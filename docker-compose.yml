@@ -1,0 +1,13 @@
+services:
+  glosser:
+    build: .
+    ports:
+      - "8000:8000"
+    # Датасет, веса и кэш базовой модели лежат в ./data рядом с репозиторием.
+    volumes:
+      - ./data:/app/data
+    # Файлы в ./data создаются от вашего пользователя, а не от root.
+    user: "${UID:-1000}:${GID:-1000}"
+    environment:
+      SB_THREADS: "4"
+    restart: unless-stopped

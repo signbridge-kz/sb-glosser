@@ -1,0 +1,25 @@
+# Рабочие данные: копия датасета, веса модели, журнал обучения
+/data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+
+# Frontend
+/frontend/node_modules/
+/frontend/.next/
+/frontend/next-env.d.ts
+/frontend/tsconfig.tsbuildinfo
+/frontend/out/
+
+# Архивы весов
+*.tar
+*.tar.gz
+
+.env
+.DS_Store
